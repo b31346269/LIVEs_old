@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+option csharp_namespace = "HoleDataModels_protobuf";
+
+message Coordinate {
+  repeated double left_top = 1;
+  repeated double right_bottom = 2;
+  repeated double middle = 3;
+}
+
+message HoleDataDetail {
+  string tag = 1;
+  Coordinate coordinate = 2;
+  double width = 3;
+  double height = 4;
+  repeated double xywh = 5;
+  string status = 6;
+}
+
+message HoleData {
+  map<string, HoleDataDetail> hole = 1;
+}
+
+message LiveData {
+  HoleData hole = 1;
+  message WrenchData {}
+  WrenchData wrench = 2;
+  int64 timestamp = 3; 
+}

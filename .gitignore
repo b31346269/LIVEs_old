@@ -1,0 +1,28 @@
+# 這會讓 Git 忽略這些肥大的自動生成資料夾
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# 忽略編譯檔案與系統隱藏檔
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 系統隱藏檔
+.DS_Store
+Thumbs.db

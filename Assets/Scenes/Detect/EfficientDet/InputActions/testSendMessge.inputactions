@@ -1,0 +1,34 @@
+{
+    "name": "testSendMessge",
+    "maps": [
+        {
+            "name": "sendMessge",
+            "id": "d9c414c8-8de3-4d47-831e-45484e078e9a",
+            "actions": [
+                {
+                    "name": "send",
+                    "type": "Button",
+                    "id": "85a4db3d-a00a-4410-bb4e-c745fe4aa3d5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5d8895fe-bc43-4902-b755-0f0dbaa40e7f",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "send",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

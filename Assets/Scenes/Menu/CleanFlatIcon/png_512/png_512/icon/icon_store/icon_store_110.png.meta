@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 00c1b9abdbfaff847ac406f87347bacf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8826856382686670673
+    second: icon_store_110_0
+  - first:
+      213: -7713913560217118155
+    second: icon_store_110_1
+  - first:
+      213: 9181483274614627068
+    second: icon_store_110_2
+  - first:
+      213: 4104729717021342662
+    second: icon_store_110_3
+  - first:
+      213: -1153090199773460627
+    second: icon_store_110_4
+  - first:
+      213: 2855121014598292809
+    second: icon_store_110_5
+  - first:
+      213: 5283514465428005473
+    second: icon_store_110_6
+  - first:
+      213: -1934660982683178370
+    second: icon_store_110_7
+  - first:
+      213: -525871384229742782
+    second: icon_store_110_8
+  - first:
+      213: 2483088545117674581
+    second: icon_store_110_9
+  - first:
+      213: 347511303154944022
+    second: icon_store_110_10
+  - first:
+      213: 4158277118980310302
+    second: icon_store_110_11
+  - first:
+      213: -4022949997742779215
+    second: icon_store_110_12
+  - first:
+      213: 3743093796098100734
+    second: icon_store_110_13
+  - first:
+      213: 1067448312613503601
+    second: icon_store_110_14
+  - first:
+      213: -664191765620243815
+    second: icon_store_110_15
+  - first:
+      213: -4439056225642294690
+    second: icon_store_110_16
+  - first:
+      213: 323743653263203950
+    second: icon_store_110_17
+  - first:
+      213: 76747571702487108
+    second: icon_store_110_18
+  - first:
+      213: 5452900108049271472
+    second: icon_store_110_19
+  - first:
+      213: 8547924067844722216
+    second: icon_store_110_20
+  - first:
+      213: 7041340794470508644
+    second: icon_store_110_21
+  - first:
+      213: -7949673812003710239
+    second: icon_store_110_22
+  - first:
+      213: -7417121496524448008
+    second: icon_store_110_23
+  - first:
+      213: -8105987913286868755
+    second: icon_store_110_24
+  - first:
+      213: 4908065560894491729
+    second: icon_store_110_25
+  - first:
+      213: -634976650551432829
+    second: icon_store_110_26
+  - first:
+      213: -418322022351137540
+    second: icon_store_110_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icon_store_110_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 394
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0529af2e4b08580800000000000000
+      internalID: -8826856382686670673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 454
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a903fac7ca2f490800000000000000
+      internalID: -7713913560217118155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_2
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 387
+        width: 85
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa5896846e2b6f70800000000000000
+      internalID: 9181483274614627068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_3
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 454
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbfb0a0eede6f830800000000000000
+      internalID: 4104729717021342662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_4
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 393
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67c48892966fffe0800000000000000
+      internalID: -1153090199773460627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_5
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 227
+        width: 52
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94552e98f6d6f9720800000000000000
+      internalID: 2855121014598292809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 334
+        width: 125
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162697db960d25940800000000000000
+      internalID: 5283514465428005473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 213
+        width: 150
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a6c562614b625e0800000000000000
+      internalID: -1934660982683178370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_8
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 333
+        width: 124
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247717123cab3b8f0800000000000000
+      internalID: -525871384229742782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_9
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 352
+        width: 71
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c949530e3b57220800000000000000
+      internalID: 2483088545117674581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 300
+        width: 91
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618cbf360bb92d400800000000000000
+      internalID: 347511303154944022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 352
+        width: 71
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15c47a120b25b930800000000000000
+      internalID: 4158277118980310302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 299
+        width: 90
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b41263aa4c9b28c0800000000000000
+      internalID: -4022949997742779215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 152
+        width: 125
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd456dc9f322f330800000000000000
+      internalID: 3743093796098100734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_14
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 152
+        width: 125
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1720b61b59650de00800000000000000
+      internalID: 1067448312613503601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_15
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 225
+        width: 52
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9924773bb1158c6f0800000000000000
+      internalID: -664191765620243815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_16
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 222
+        width: 39
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52da94c1ed4562c0800000000000000
+      internalID: -4439056225642294690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_17
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 169
+        width: 90
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e5a0b232b2e7400800000000000000
+      internalID: 323743653263203950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_18
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 213
+        width: 108
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44853b48289a01100800000000000000
+      internalID: 76747571702487108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_19
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 169
+        width: 90
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba47ffe1c79cab40800000000000000
+      internalID: 5452900108049271472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_20
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 221
+        width: 38
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e85ee96a350a670800000000000000
+      internalID: 8547924067844722216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_21
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 59
+        width: 37
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468a1ec552ed7b160800000000000000
+      internalID: 7041340794470508644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_22
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 134
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea1b4389c51da190800000000000000
+      internalID: -7949673812003710239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_23
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 49
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe1fb7eb47111990800000000000000
+      internalID: -7417121496524448008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_24
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 133
+        width: 88
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de02de2b0feb18f80800000000000000
+      internalID: -8105987913286868755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_25
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 57
+        width: 38
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cc173af93fc1440800000000000000
+      internalID: 4908065560894491729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_26
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 7
+        width: 88
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389e63fb91c1037f0800000000000000
+      internalID: -634976650551432829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon_store_110_27
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 7
+        width: 89
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf499084652d13af0800000000000000
+      internalID: -418322022351137540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icon_store_110_0: -8826856382686670673
+      icon_store_110_1: -7713913560217118155
+      icon_store_110_10: 347511303154944022
+      icon_store_110_11: 4158277118980310302
+      icon_store_110_12: -4022949997742779215
+      icon_store_110_13: 3743093796098100734
+      icon_store_110_14: 1067448312613503601
+      icon_store_110_15: -664191765620243815
+      icon_store_110_16: -4439056225642294690
+      icon_store_110_17: 323743653263203950
+      icon_store_110_18: 76747571702487108
+      icon_store_110_19: 5452900108049271472
+      icon_store_110_2: 9181483274614627068
+      icon_store_110_20: 8547924067844722216
+      icon_store_110_21: 7041340794470508644
+      icon_store_110_22: -7949673812003710239
+      icon_store_110_23: -7417121496524448008
+      icon_store_110_24: -8105987913286868755
+      icon_store_110_25: 4908065560894491729
+      icon_store_110_26: -634976650551432829
+      icon_store_110_27: -418322022351137540
+      icon_store_110_3: 4104729717021342662
+      icon_store_110_4: -1153090199773460627
+      icon_store_110_5: 2855121014598292809
+      icon_store_110_6: 5283514465428005473
+      icon_store_110_7: -1934660982683178370
+      icon_store_110_8: -525871384229742782
+      icon_store_110_9: 2483088545117674581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "ImageTransfer_protobuf";
+
+// 定義一個訊息結構來傳輸影像
+message ImageTransfer {
+  // 影像的二進制數據，例如 JPEG 或 PNG 檔案的內容
+  bytes image_data = 1;
+
+  // 影像的寬度 (可選，但建議加入)
+  int32 width = 2;
+
+  // 影像的高度 (可選，但建議加入)
+  int32 height = 3;
+
+  // 影像的格式，例如 "jpeg", "png" (可選，但建議加入)
+  string format = 4;
+  
+  int64 timestamp = 5; 
+}
